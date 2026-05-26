@@ -1,0 +1,6 @@
+{
+  "name": "Tebak Skor Piala Dunia",
+  "description": "Platform tebak skor pertandingan Piala Dunia. Kumpulkan poin dari tebakan yang akurat dan tukarkan dengan berbagai hadiah menarik di Toko Penukaran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
